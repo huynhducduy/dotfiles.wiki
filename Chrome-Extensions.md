@@ -1,3 +1,4 @@
+# Google Chrome Extensions
 ## Essentials:
 * OneTab
 * Poper Blocker
