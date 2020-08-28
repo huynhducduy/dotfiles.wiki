@@ -1,1 +1,3 @@
-Welcome to the dotfiles wiki!
+## Available wiki
+* [Google Chrome Extensions](https://github.com/huynhducduy/dotfiles/wiki/Chrome-Extensions)
+* [Visual Studio Code Extensions](https://github.com/huynhducduy/dotfiles/wiki/VSCode-Extensions)
