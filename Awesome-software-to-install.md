@@ -1,6 +1,7 @@
 # Awesome software to install
 
 ## Must-have
+- Adobe(s) ($$$)
 - Contexts 3 ($)
 - PDF Expert ($)
 - Musixmatch
