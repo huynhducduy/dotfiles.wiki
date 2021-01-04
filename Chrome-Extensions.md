@@ -14,6 +14,7 @@
 * JSONView
 * MetaMask
 * Wappalyzer
+* Vimium
 
 ## Github:
 * OctoLinker
