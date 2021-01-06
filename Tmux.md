@@ -28,8 +28,10 @@ l: list windows
 ------------------------------------
 d: detach session
 ------------------------------------
+tmux ls
 tmux attach -t <session> [or] -a
 tmux rename-session -t <session number> <session name>
 tmux kill-session -t <session>
 tmux new -s <named-session>
+tmux source-file ~/.tmux.conf
 ```
