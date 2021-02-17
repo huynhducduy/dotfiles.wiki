@@ -2,7 +2,7 @@
 ## Essentials:
 * OneTab
 * Poper Blocker
-* The Great Suspender
+* The Great Suspender (from github)
 * uBlock Origin
 * Medium Unlimited (from github)
 * The Flash Video Downloader
