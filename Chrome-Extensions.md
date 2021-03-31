@@ -5,6 +5,7 @@
 * The Great Suspender (from github)
 * uBlock Origin
 * Medium Unlimited (from github)
+* Universal Bypass (from github)
 * The Flash Video Downloader
 * daily.dev
 * EditThisCookies
