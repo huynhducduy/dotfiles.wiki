@@ -1,29 +1,35 @@
-## General:
+## UI + Hightlighting:
 * Nyan Progress Bar
 * One Dark theme
 * Atom Material Icons
 * Extra Icons
-* .env files support
-* .ignore
 * ANSI Highlighter
 * CodeGlance
-* Codota AI
-* Tabnine
-* GitToolBox
 * HighlightBracketPair
-* Rainbow Brackét
-* Ideolog
+* Rainbow Brackets
 * Indent Rainbow
+* Ideolog
+
+## General:
+* GitToolBox
+* .env files support
+* .ignore
 * Save Actions
 * String Manipulation
-* Go
-* Go Template
+
+## AI Suggestion + Auto completion:
+* Codota AI
+* Tabnine
+
+## JS accessories:
 * JSGraphQL
 * Prettier
 * Styled Components & Styled JSX
 * Tailwind CSS
 
 ## Others
+* Go
+* Go Template
 * Python
 * Rust
 * Scala
