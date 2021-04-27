@@ -30,6 +30,11 @@
 * Redux DevTools
 * MobX Developer Tools
 * Vue.js Devtools
+* Three.js Developer Tools
+
+## UI Design:
+* Visbug
+* Dimensions
 
 ## Fun:
 * Nyan Cat Progress Bar for Youtube
