@@ -1,6 +1,6 @@
 # Visual Studio Code Extensions
 ## Essentials + General:
-* Ayu
+* Ayu/Github Theme
 * Bracket Pair Colorizer 2
 * Highlight Matching Tag
 * indent-rainbow
@@ -21,11 +21,11 @@
 * GitLens
 * Code Spell Checker
 * Better Comment
-* Auto Close Tag
+* // Auto Close Tag // May conflict with VSCode's default auto close tag
 * Auto Import
 * Auto Rename Tag
 
-## Node/Js/Ts/React/React Native/Vue:
+## Node/Js/Ts/React/React Native/Vue/Svelte:
 * Node.js Extension Pack = ESLint + npm + JavaScript (ES6) code snippets + Search node_modules + NPM IntelliSense + Path IntelliSense
 * Babel Javascript
 * vscode-styled-components
@@ -42,10 +42,15 @@
 * Vetur + VuePeek
 * Document This
 * ES7 React/Redux/GraphQL/React-Native snippets => Simple React Snippets
+* i18n Ally
+* SonarLint
+* Svelte for VSCode
 
-## SASS:
+## SASS + PostCSS + Styling:
 * SASS
 * SCSS IntelliSense
+* PostCSS Language Support
++ Tailwind CSS Intelliense
 
 ## HTML/CSS:
 * IntelliSense for CSS class names in HTML
