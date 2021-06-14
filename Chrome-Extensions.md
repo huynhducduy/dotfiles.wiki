@@ -6,6 +6,7 @@
 * uBlock Origin
 * Medium Unlimited (from github)
 * Universal Bypass (from github)
+* Bypass Paywalls (from github)
 * The Flash Video Downloader
 * daily.dev
 * EditThisCookies
