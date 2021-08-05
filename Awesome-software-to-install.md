@@ -15,7 +15,7 @@
 - Workspaces ($)
 - Pixelmator Pro ($)
 - Parallels Desktop ($)
+- CleanShot X ($)
 
 ## Still awesome
-- jumpcut
 - hidden-bar or Bartender ($)
