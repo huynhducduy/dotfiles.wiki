@@ -16,6 +16,7 @@
 - Pixelmator Pro ($)
 - Parallels Desktop ($)
 - CleanShot X ($)
+- Noizio ($)
 
 ## Still awesome
 - hidden-bar or Bartender ($)
