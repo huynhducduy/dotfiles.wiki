@@ -9,7 +9,6 @@
 - Lilyview or Xee ($)
 - Cleanmymac ($)
 - Microsoft Office ($)
-- Alfred ($)
 - Folx ($)
 - Sketch ($)
 - Workspaces ($)
