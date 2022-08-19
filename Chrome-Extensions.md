@@ -2,11 +2,11 @@
 ## Essentials:
 * OneTab
 * Poper Blocker
-* The Great Suspender (from github)
+* The Marvellous Suspender or The Great Suspender (from [github](https://github.com/aciidic/thegreatsuspender-notrack))
 * uBlock Origin
-* Medium Unlimited (from github)
+* Medium Unlimited (from [github](https://github.com/manojVivek/medium-unlimited))
 * FastForward
-* Bypass Paywalls (from github)
+* Bypass Paywalls (from [github](https://github.com/iamadamdev/bypass-paywalls-chrome))
 * The Flash Video Downloader
 * daily.dev
 * EditThisCookies
