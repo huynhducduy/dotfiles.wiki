@@ -1,0 +1,12 @@
+- [https://www.raycast.com/nhojb/brew](https://www.raycast.com/nhojb/brew)
+- [https://www.raycast.com/thomas/spotify-controls](https://www.raycast.com/thomas/spotify-controls)
+- [https://www.raycast.com/rolandleth/kill-process](https://www.raycast.com/rolandleth/kill-process)
+- [https://www.raycast.com/fedevitaledev/music](https://www.raycast.com/fedevitaledev/music)
+- [https://www.raycast.com/ThatNerd/timers](https://www.raycast.com/ThatNerd/timers)
+- [https://www.raycast.com/guga4ka/authy](https://www.raycast.com/guga4ka/authy)
+- [https://www.raycast.com/d3caf/clear-clipboard](https://www.raycast.com/d3caf/clear-clipboard)
+- [https://www.raycast.com/vimtor/pastebin](https://www.raycast.com/vimtor/pastebin)
+- [https://www.raycast.com/Haojen/toggle-desktop-visibility](https://www.raycast.com/Haojen/toggle-desktop-visibility)
+
+- [https://www.raycast.com/Codely/google-chrome](https://www.raycast.com/Codely/google-chrome)
+- [https://www.raycast.com/gebeto/translate](https://www.raycast.com/gebeto/translate)
